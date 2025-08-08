@@ -1,0 +1,16 @@
+fastapi>=0.68.0
+uvicorn[standard]>=0.15.0
+httpx>=0.24.0
+python-dotenv>=0.19.0
+structlog>=21.1.0
+python-multipart>=0.0.5
+
+# Optional dependencies for enhanced functionality
+pydantic>=1.8.2
+
+# LLM client dependencies (keeping existing)
+openai>=1.0.0
+
+# Development and testing
+pytest>=6.2.4
+pytest-asyncio>=0.18.0 
